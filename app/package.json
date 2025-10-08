@@ -4,7 +4,7 @@
   "description": "Hello Node.js",
   "main": "app.js",
   "scripts": {
-    "start": "node app.js"
+    "start": "nodemon app.js"
   },
   "keywords": [
     "Hello"
@@ -12,7 +12,6 @@
   "author": "Renato Lenz Costalima",
   "license": "Apache-2.0",
   "dependencies": {
-  },
-  "devDependencies": {
+    "nodemon": "^3.1.10"
   }
 }
